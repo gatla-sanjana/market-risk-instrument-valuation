@@ -1,17 +1,11 @@
 """
 Market Risk & Instrument Valuation Toolkit
-==========================================
-Part 1: Portfolio Value-at-Risk (Historical, Parametric, Monte Carlo) + Expected Shortfall
-Part 2: VaR backtesting (rolling window, Kupiec POF test)
-Part 3: Valuation of financial instruments
-        - Black-Scholes option pricing + Greeks + put-call parity check
-        - Fixed-rate bond pricing, duration, convexity
 
-Data: by default uses SIMULATED correlated daily prices (so the project runs anywhere).
-To use real data, put a CSV with a Date column and one price column per asset at
-data/prices.csv (e.g. downloaded from Yahoo Finance / NSE) and re-run.
+Portfolio risk measurement, VaR backtesting and financial
+instrument valuation using Python.
 
-Run:  python market_risk_toolkit.py
+Input: data/prices.csv (optional)
+Output: charts and risk results in the outputs directory.
 """
 import os
 import numpy as np
